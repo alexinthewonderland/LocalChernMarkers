@@ -1,7 +1,7 @@
 # LocalChernMarkers
 This page is currently is still on progress sorry! It is mainly a repository of my work done on calculating the Local Chern Marker (LCM) which is done under the supervision of Prof. Ady Stern from the Weizmann Institute of Science. 
 
-In this repo, you will see a file (still also on progress) about what I learned and summary of this project. This note will be a continuously updated note, until the project is finished. 
+In this repo, you will see a fil about what I learned and summary of this project. 
 
 # Important Files things to note
 * TM_calculation.m
@@ -102,7 +102,7 @@ With the following coefficient form
 # Localization Length Calculation
 To actually check whether the phase transition of the LCM phase diagram indicates a topological phase transition, we attempt to relate it with the localization length or in other words how the disorder affects the quantum transport. So we start by a weird problem already: we have a 2D system, how do we calculate the localization since transfer matrices could only be calculated in 1D chain? This problem is answered in [Sarma's paper](https://iopscience.iop.org/article/10.1088/0022-3719/14/6/003) where we transform the problem into a quasi-1D problem which means that the system is approximately 1D but not actually 1D (weird right, but thats the creative part!). This happens for example if you see a cylinder with much much longer axial length compared to the radius, and if you see this very long radius from far away, what you see is just a 1D strip.
 
-We define the quasi-1D localization length as $\ \rho_q1D$ while also defining the dimensionless quasi-1D localization length as $\ \Lambda = \rho_{q1D}/L$. By scaling analysis \textcolor{red}{(haven't understood what this is)} we then could get the localization of the original 2D shape system.
+We define the quasi-1D localization length as $\ \rho_q1D$ while also defining the dimensionless quasi-1D localization length as $\ \Lambda = \rho_{q1D}/L$. By scaling analysis we then could get the localization of the original 2D shape system.
 ```math
   O_M = \prod_{n=1}^{M} T_n
 ```

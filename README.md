@@ -1,7 +1,7 @@
 # LocalChernMarkers
 This page is currently is still on progress sorry! It is mainly a repository of my work done on calculating the Local Chern Marker (LCM) which is done under the supervision of Prof. Ady Stern from the Weizmann Institute of Science. 
 
-In this repo, you will see a fil about what I learned and summary of this project. 
+In this repo, you will see a fil about what the background theory of local chern markers and summary of this project. 
 
 # Important Files things to note
 * TM_calculation.m
